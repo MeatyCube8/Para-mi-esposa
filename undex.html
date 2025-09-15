@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tarjeta Virtual 💌</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #87CEEB; /* Celeste */
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      overflow: hidden;
+    }
+
+    h1 {
+      color: red;
+      font-size: 3em;
+      text-align: center;
+      text-shadow: 2px 2px 5px white;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    /* Flores amarillas en las esquinas */
+    .flor {
+      position: absolute;
+      font-size: 3em;
+      animation: girar 5s linear infinite;
+    }
+    .top-left { top: 10px; left: 10px; }
+    .top-right { top: 10px; right: 10px; }
+    .bottom-left { bottom: 10px; left: 10px; }
+    .bottom-right { bottom: 10px; right: 10px; }
+
+    @keyframes girar {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* Corazones flotando */
+    .corazon {
+      position: absolute;
+      color: pink;
+      font-size: 2em;
+      animation: flotar 6s infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes flotar {
+      0% { transform: translateY(100vh) scale(1); opacity: 0; }
+      30% { opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Flores en las esquinas -->
+<div class="flor top-left">🌻</div>
+<div class="flor top-right">🌻</div>
+<div class="flor bottom-left">🌻</div>
+<div class="flor bottom-right">🌻</div>
+
+
+  <!-- Mensaje central -->
+  <h1>Gracias por ser vos y amarme tanto 💖</h1>
+
+  <!-- Corazones flotando -->
+  <div class="corazon" style="left:20%; animation-delay: 0s;">💗</div>
+  <div class="corazon" style="left:40%; animation-delay: 2s;">💗</div>
+  <div class="corazon" style="left:60%; animation-delay: 4s;">💗</div>
+  <div class="corazon" style="left:80%; animation-delay: 1s;">💗</div>
+
+</body>
+</html>
